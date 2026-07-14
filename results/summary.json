@@ -1,0 +1,41 @@
+{
+  "network": {
+    "n_nodes": 8,
+    "n_edges": 8,
+    "total_energy": 0.001,
+    "donors": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "receivers": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "avg_edge_weight": 0.324
+  },
+  "results": [
+    {
+      "method": "brute_force",
+      "value": -2.8636,
+      "runtime_sec": 0.00398
+    },
+    {
+      "method": "simulated_annealing",
+      "value": -2.8636,
+      "runtime_sec": 0.3663
+    },
+    {
+      "method": "QAOA (p=2)",
+      "value": -2.8636,
+      "runtime_sec": 0.73962,
+      "qubits_used": 8,
+      "optimizer_iterations": 150
+    }
+  ],
+  "qaoa_reached_global_optimum": true,
+  "optimality_gap": 0.0
+}
